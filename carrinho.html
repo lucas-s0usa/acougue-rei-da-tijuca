@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241d1b"><title>Finalizar pedido | Açougue Rei da Tijuca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body class="checkout-page">
+  <header class="checkout-header"><a class="checkout-brand" href="index.html"><img src="logo_tranparente.png" alt="Açougue Rei da Tijuca"><span>AÇOUGUE REI DA TIJUCA</span></a><a class="back-link" href="index.html"><i class="fa-solid fa-arrow-left"></i> Voltar ao catálogo</a></header>
+  <main class="checkout-wrap">
+    <div class="checkout-intro"><span class="eyebrow">SEU PEDIDO</span><h1>Finalizar pedido</h1><p>Confira seus produtos e preencha os dados para enviar seu pedido pelo WhatsApp.</p></div>
+    <section class="checkout-card"><div class="checkout-section-title"><i class="fa-solid fa-basket-shopping"></i><h2>Seu carrinho</h2></div><div id="checkout-items" class="checkout-items"><p class="checkout-empty">Seu carrinho está vazio.</p></div><div class="checkout-actions"><a href="index.html#catalogo" class="continue-link"><i class="fa-solid fa-plus"></i> Adicionar mais produtos</a><span id="items-summary">0 produtos</span></div></section>
+    <form id="checkout-form" class="checkout-card checkout-form">
+      <div class="checkout-section-title"><i class="fa-solid fa-clipboard-list"></i><h2>Dados do pedido</h2></div>
+      <div class="form-grid">
+        <label>Nome <input name="firstName" autocomplete="given-name" required maxlength="60" placeholder="Seu nome"></label>
+        <label>Sobrenome <input name="lastName" autocomplete="family-name" required maxlength="80" placeholder="Seu sobrenome"></label>
+        <label class="full-field">Local de entrega <input name="delivery" autocomplete="street-address" required maxlength="180" placeholder="Rua, número, bairro e complemento"></label>
+        <label class="full-field">Forma de pagamento <select name="payment" required><option value="">Selecione uma opção</option><option>Pix</option><option>Dinheiro</option><option>Cartão de débito</option><option>Cartão de crédito</option><option>A combinar</option></select></label>
+        <label class="full-field">Observações <textarea name="notes" rows="5" maxlength="1000" placeholder="Ex.: preferência no corte, horário para entrega, instruções adicionais..."></textarea></label>
+      </div>
+      <button class="send-order" id="send-order" type="submit"><i class="fa-brands fa-whatsapp"></i> Enviar pedido pelo WhatsApp</button>
+      <p class="checkout-note">A equipe confirmará a disponibilidade, o valor final e os detalhes da entrega pelo WhatsApp.</p>
+    </form>
+  </main>
+  <script src="carrinho.js?v=20261224-peso-validado-v4"></script>
+</body></html>

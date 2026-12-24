@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170d0d">
+  <meta name="description" content="Açougue Rei da Tijuca: cortes selecionados, kits para churrasco e atendimento para fazer seu pedido.">
+  <title>Açougue Rei da Tijuca | Qualidade para sua mesa</title>
+  <link rel="stylesheet" href="style.css?v=20261224-peso-validado-v4">
+  <link rel="icon" type="image/png" href="logo_tranparente.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Açougue Rei da Tijuca, início">
+      <img src="logo_tranparente.png" alt="Logo do Açougue Rei da Tijuca">
+      <span><strong>REI DA TIJUCA</strong><small>AÇOUGUE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="#catalogo"><i class="fa-solid fa-store" aria-hidden="true"></i> Ver catálogo</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span></span> TRADIÇÃO E QUALIDADE</span>
+        <h1>O sabor de um bom corte<br><em>começa na escolha.</em></h1>
+        <p>Cortes selecionados e opções para deixar seu churrasco e o dia a dia ainda melhores.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#catalogo">Ver produtos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="button button-ghost" href="https://wa.me/5521996841052" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale pelo WhatsApp</a>
+        </div>
+        <div class="hero-note"><i class="fa-solid fa-fire" aria-hidden="true"></i> Seu próximo churrasco começa aqui.</div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">REI <span>DA</span> TIJUCA</div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalogo">
+      <div class="section-heading catalog-heading">
+        <div>
+          <span class="eyebrow eyebrow-dark">PREÇOS ATUALIZADOS</span>
+          <h2>Nosso catálogo</h2>
+          <p class="catalog-subtitle">Consulte os cortes e encontre o que procura.</p>
+        </div>
+        
+      </div>
+
+      <div class="catalog-tools">
+        <label class="catalog-search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input id="catalog-search" type="search" placeholder="Buscar produto, por exemplo: alcatra..." autocomplete="off">
+        </label>
+        <div class="catalog-tools-actions">
+          <div class="catalog-status" id="catalog-status" role="status" aria-live="polite">
+            <span class="status-dot"></span> Conectando à tabela de preços...
+          </div>
+          <a class="cart-toggle" id="cart-toggle" href="carrinho.html">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+            Carrinho <span id="cart-count">0</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="catalog-filters" id="catalog-filters" aria-label="Filtrar por categoria">
+        <button class="filter-chip active" type="button" data-category="Todos">Todos</button>
+        <button class="filter-chip" type="button" data-category="Bovino">Bovino</button>
+        <button class="filter-chip" type="button" data-category="Miúdos Bovinos">Miúdos bovinos</button>
+        <button class="filter-chip" type="button" data-category="Aves">Aves</button>
+        <button class="filter-chip" type="button" data-category="Suínos">Suínos</button>
+        <button class="filter-chip" type="button" data-category="Pescados">Pescados</button>
+        <button class="filter-chip" type="button" data-category="Especiais">Especiais</button>
+      </div>
+
+
+
+      <div class="catalog-grid" id="catalog-grid">
+        <div class="catalog-message"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Carregando produtos da planilha...</div>
+      </div>
+      <p class="catalog-footnote">Os preços são consultados na tabela publicada pelo açougue e podem mudar. Para confirmar disponibilidade e valor final, fale com nossa equipe.</p>
+    </section>
+
+<section class="order-band">
+      <div><span class="eyebrow">FALOU, PEDIU!</span><h2>Encontrou o que procura?</h2><p>Consulte a disponibilidade e fale com nossa equipe pelo WhatsApp.</p></div>
+      <a class="button button-light" href="https://wa.me/5521996841052" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <a class="footer-brand" href="#inicio"><img src="logo_tranparente.png" alt=""><span><strong>REI DA TIJUCA</strong><small>AÇOUGUE</small></span></a>
+    <p>Qualidade para sua mesa e bons momentos para compartilhar.</p>
+    <div class="footer-links"><a href="https://wa.me/5521996841052" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a href="#catalogo"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Catálogo</a></div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> Açougue Rei da Tijuca.</span><a href="#inicio">Voltar ao topo ↑</a></div>
+  </footer>
+
+  <script src="catalog.js?v=20261224-peso-validado-v4"></script>
+</body>
+</html>

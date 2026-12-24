@@ -1,0 +1,30 @@
+AÇOUGUE REI DA TIJUCA - SITE COMPLETO COM CARRINHO
+
+1. Faça uma cópia da pasta antiga antes de substituir.
+2. Extraia a pasta Rei_da_tijuca deste ZIP para Downloads.
+3. Abra o Terminal e execute:
+   cd ~/Downloads/Rei_da_tijuca
+   python3 -m http.server 8000 --bind 0.0.0.0
+4. Acesse http://SEU-IP:8000 no navegador.
+5. Na primeira instalação desta atualização, faça uma recarga forçada uma vez (Mac: Cmd + Shift + R). Depois disso, o site verifica novas versões automaticamente a cada 30 segundos e recarrega quando detectar uma atualização.
+
+CATÁLOGO E CARRINHO
+- O catálogo continua consultando a planilha Google Sheets publicada em CSV.
+- O catálogo atualiza automaticamente a cada 30 segundos.
+- Produtos por kg aceitam peso fracionado (ex.: 1,5 kg).
+- Produtos por unidade, peça ou pacote aceitam quantidade inteira.
+- O carrinho permite alterar quantidades e remover produtos.
+- O botão de finalizar monta uma única mensagem com todos os itens e abre o WhatsApp.
+- O site não calcula total estimado: disponibilidade e valor final são confirmados pela equipe.
+
+WHATSAPP
+Número configurado: (21) 99684-1052.
+
+IMPORTANTE
+Mantenha index.html, catalog.js, style.css e as imagens na mesma pasta.
+O arquivo catalog.js é necessário para carregar a planilha e o funcionamento do carrinho.
+
+ATUALIZAÇÃO AUTOMÁTICA DO SITE
+- O arquivo version.json informa a versão publicada.
+- Quando uma nova versão for instalada e version.json mudar, as páginas já abertas detectarão a mudança em até 30 segundos e recarregarão sozinhas.
+- Para cada nova atualização do site, publique junto o index.html, catalog.js, style.css e version.json.

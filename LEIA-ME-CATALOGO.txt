@@ -1,0 +1,57 @@
+AÇOUGUE REI DA TIJUCA - CATÁLOGO DINÂMICO
+
+O que foi adicionado
+- Seção "Nosso catálogo" na página inicial.
+- Filtros por categoria e campo de busca.
+- Leitura da planilha Google publicada em CSV.
+- Tentativa de atualização automática a cada 30 segundos.
+- Não usa IA nem n8n para o catálogo.
+
+IMPORTANTE
+A leitura depende de o Google permitir que o navegador acesse o CSV publicado.
+Se o navegador bloquear a consulta por CORS, a próxima etapa será criar uma pequena
+ponte local (por exemplo, um servidor Python no próprio Mac). Isso não exige publicar
+o site na internet, nem dar acesso de edição à planilha.
+
+COMO TESTAR
+1. Extraia a pasta Rei_da_tijuca.
+2. Abra o Terminal e entre na pasta:
+   cd /caminho/para/Rei_da_tijuca
+3. Inicie um servidor local:
+   python3 -m http.server 8000
+4. Abra no navegador:
+   http://localhost:8000
+
+A página index.html deve ser aberta pelo endereço localhost, não clicando duas vezes
+no arquivo, para evitar restrições do navegador ao carregar dados externos.
+
+A planilha continua sendo a fonte oficial dos preços.
+O catálogo informa que os preços podem mudar e orienta confirmar disponibilidade
+e valor final com a equipe.
+
+ARQUIVOS
+- index.html: página principal com o catálogo.
+- style.css: estilos.
+- catalog.js: leitura, organização, filtros e atualização da planilha.
+- A página antiga do chatbot/n8n e seus estilos foram removidos desta versão. O atendimento agora direciona para o WhatsApp.
+
+
+Limpeza desta versão:
+- Removida a página antiga chatbot.html e o CSS style_chat.css, que dependiam do n8n.
+- Removida a fonte RubikWetPaint-Regular.ttf: não havia referência a ela no HTML/CSS atual.
+- Os botões de pedido agora levam ao catálogo ou ao WhatsApp.
+- O catálogo continua lendo a planilha publicada em CSV nos bastidores; o visitante vê os produtos no site, sem precisar abrir o Google Sheets.
+
+
+ATUALIZAÇÃO DE FOCO DO SITE
+- O catálogo foi movido para logo depois da apresentação inicial (hero).
+- Cada produto ganhou um botão para iniciar o pedido/consulta pelo WhatsApp do açougue.
+- O número de contato foi atualizado para (21) 99684-1052.
+- A página do Google Sheets não é apresentada ao visitante; os dados continuam sendo lidos em segundo plano.
+
+
+ATUALIZAÇÃO: CARRINHO DE PEDIDOS
+- Cada produto possui campo para peso ou quantidade conforme sua unidade cadastrada.
+- Itens adicionados ficam reunidos em um carrinho, com opção de alterar ou remover.
+- A finalização gera uma única mensagem de WhatsApp com todos os produtos e quantidades.
+- O site não soma valores estimados; a equipe confirma disponibilidade e preço final.
